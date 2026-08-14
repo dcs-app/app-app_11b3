@@ -1,0 +1,104 @@
+/* --- Existing shared styles from BUILD_MANIFEST.json (truncated for brevity) --- */
+:root{--font-serif:'Fraunces','Cormorant','Playfair Display',serif;--font-sans:'Inter',system-ui,sans-serif;--color-bg:#FAF7F2;--color-surface:#FFFFFF;--color-text-primary:#1F1611;--color-text-secondary:#6B5D52;--color-accent:#B8860B;--color-border:rgba(31,22,17,0.1);--color-header-bg:rgba(250,247,242,0.94);--color-footer-bg:#1F1611;--radius-sm:6px;--radius-md:12px;--radius-lg:32px;--shadow-sm:0 2px 8px rgba(31,22,17,0.06);--shadow-md:0 12px 36px rgba(31,22,17,0.1);--max-content-width:1200px;}
+*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%;overflow-x:hidden}body{font-family:var(--font-sans);background:var(--color-bg);color:var(--color-text-primary);-webkit-font-smoothing:antialiased;line-height:1.5;font-size:16px}h1,h2,h3{font-family:var(--font-serif);color:var(--color-text-primary);line-height:1.15}a{color:inherit;text-decoration:none}img{max-width:100%;height:auto;display:block}main{max-width:var(--max-content-width);margin:0 auto;padding:24px;overscroll-behavior:contain}
+
+/* Header */
+.site-header{background:var(--color-header-bg);backdrop-filter:saturate(90%) blur(6px);box-shadow:var(--shadow-sm);border-bottom:1px solid var(--color-border)}
+.header-inner{max-width:var(--max-content-width);margin:0 auto;padding:18px 24px;display:flex;align-items:center;gap:16px}
+a.brand{font-family:var(--font-serif);font-weight:700;font-size:1.125rem;color:var(--color-text-primary)}
+.primary-nav{display:flex;gap:14px;margin-left:12px;flex:1;justify-content:center}
+.primary-nav a{padding:8px 10px;border-radius:8px;color:var(--color-text-primary);font-weight:600}
+.primary-nav a:hover{background:rgba(0,0,0,0.02)}
+.header-cta{margin-left:auto}
+.btn-reserve{display:inline-block;background:var(--color-accent);color:var(--color-surface);padding:10px 14px;border-radius:10px;font-weight:700;box-shadow:var(--shadow-sm)}
+.btn-reserve:hover{opacity:0.95}
+
+/* Footer */
+.site-footer{background:var(--color-footer-bg);color:var(--color-surface);padding:28px 16px}
+.footer-inner{max-width:var(--max-content-width);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.06)}
+.footer-col h4{font-family:var(--font-serif);margin-bottom:8px;font-size:1rem;color:var(--color-surface)}
+.footer-col p,a{color:rgba(255,255,255,0.9);font-size:0.95rem}
+.footer-social{margin-top:8px;display:flex;gap:12px}
+.footer-social a{color:rgba(255,255,255,0.95);font-weight:700}
+.footer-bottom{max-width:var(--max-content-width);margin:16px auto 0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,0.7)}
+.footer-copy{font-size:0.9rem}
+.footer-brand{font-weight:700}
+
+/* Utilities */
+.container{max-width:var(--max-content-width);margin:0 auto;padding:0 24px}
+.card{background:var(--color-surface);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border:1px solid var(--color-border);padding:16px}
+.badge{display:inline-block;background:rgba(0,0,0,0.04);color:var(--color-text-secondary);padding:6px 8px;border-radius:8px;font-weight:600}
+
+/* Responsive breakpoints */
+@media (max-width: 900px) {
+  .primary-nav{display:none}
+  .header-inner{justify-content:space-between}
+  .footer-inner{grid-template-columns:1fr}
+  main{padding:16px}
+}
+@media (max-width: 768px) {
+  .header-inner,.footer-inner,main{padding:12px}
+  .primary-nav a{padding:10px 12px;font-size:0.95rem}
+  .btn-reserve{padding:12px 16px}
+}
+@media (max-width: 375px) {
+  .header-inner,.footer-inner,main{padding:8px}
+  .primary-nav{display:none}
+  .btn-reserve{min-width:44px;min-height:44px;padding:8px 12px}
+}
+@media (max-width: 320px) {
+  .btn-reserve{font-size:0.9rem}
+}
+
+/* Bottom navigation (mobile) */
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:var(--color-header-bg);
+  display:flex;
+  justify-content:space-around;
+  padding:8px 0;
+  box-shadow:var(--shadow-sm);
+  border-top:1px solid var(--color-border);
+  z-index:1000;
+}
+.bottom-nav a{
+  flex:1;
+  text-align:center;
+  color:var(--color-text-primary);
+  font-size:0.9rem;
+  padding:8px 0;
+}
+.bottom-nav a.active{color:var(--color-accent)}
+
+/* Ensure tap targets meet 44x44px minimum */
+a, button, .btn-reserve, .bottom-nav a{
+  min-height:44px;
+  min-width:44px;
+}
+
+/* Fade‑in on scroll */
+.fade-in{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .6s ease-out,transform .6s ease-out;
+}
+.fade-in.visible{
+  opacity:1;
+  transform:none;
+}
+
+/* Swipe placeholder */
+.swipeable{touch-action:pan-y}
+
+/* Reduced‑motion preference */
+@media (prefers-reduced-motion:reduce){
+  .fade-in{transition:none}
+}
+
+/* Additional utility classes */
+.hidden{display:none}
+
+/* End of file */

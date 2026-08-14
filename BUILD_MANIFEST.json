@@ -1,0 +1,129 @@
+{
+  "brand": {
+    "name": "Haveli restaurant 2",
+    "tagline": "Authentic Haryanvi flavours in a traditional haveli — Karnal",
+    "industry": "restaurant",
+    "tone": "warm"
+  },
+  "archetype": "HOSPITALITY",
+  "design_tokens": {
+    "font_serif": "'Fraunces', 'Cormorant', 'Playfair Display', serif",
+    "font_sans": "'Inter', system-ui, sans-serif",
+    "color_bg": "#FAF7F2",
+    "color_surface": "#FFFFFF",
+    "color_text_primary": "#1F1611",
+    "color_text_secondary": "#6B5D52",
+    "color_accent": "#B8860B",
+    "color_border": "rgba(31,22,17,0.1)",
+    "color_header_bg": "rgba(250,247,242,0.94)",
+    "color_footer_bg": "#1F1611",
+    "radius_sm": "6px",
+    "radius_md": "12px",
+    "radius_lg": "32px",
+    "shadow_sm": "0 2px 8px rgba(31,22,17,0.06)",
+    "shadow_md": "0 12px 36px rgba(31,22,17,0.1)",
+    "max_content_width": "1200px"
+  },
+  "pages_built": [
+    "index",
+    "menu",
+    "reservation",
+    "about",
+    "contact"
+  ],
+  "header_nav": [
+    { "label": "Home", "href": "/index.html" },
+    { "label": "Menu", "href": "/menu.html" },
+    { "label": "Reservation", "href": "/reservation.html" },
+    { "label": "About", "href": "/about.html" },
+    { "label": "Contact", "href": "/contact.html" }
+  ],
+  "footer_links": {
+    "section_1_title": "Explore",
+    "section_1_links": [
+      { "label": "Home", "href": "/index.html" },
+      { "label": "Menu", "href": "/menu.html" },
+      { "label": "Reservation", "href": "/reservation.html" }
+    ],
+    "section_2_title": "Visit",
+    "section_2_links": [
+      { "label": "About", "href": "/about.html" },
+      { "label": "Contact", "href": "/contact.html" }
+    ],
+    "section_3_title": "Hours & Info",
+    "section_3_links": [
+      { "label": "Opening hours", "href": "/index.html#hours" },
+      { "label": "Location", "href": "/contact.html" }
+    ],
+    "section_4_title": null,
+    "section_4_links": null
+  },
+  "canonical_header_html": "<header class=\"site-header\" role=\"banner\"><div class=\"header-inner\"><a href=\"/index.html\" class=\"brand\">Haveli restaurant 2</a><nav class=\"primary-nav\" aria-label=\"Primary navigation\"><a href=\"/index.html\">Home</a><a href=\"/menu.html\">Menu</a><a href=\"/reservation.html\">Reservation</a><a href=\"/about.html\">About</a><a href=\"/contact.html\">Contact</a></nav><div class=\"header-cta\"><a class=\"btn-reserve\" href=\"/reservation.html\">Reserve a Table</a></div></div></header>",
+  "canonical_footer_html": "<footer class=\"site-footer\" role=\"contentinfo\"><div class=\"footer-inner\"><div class=\"footer-col footer-hours\"><h4>Hours</h4><p>Mon–Thu: 11:00 – 22:00<br/>Fri–Sat: 11:00 – 23:30<br/>Sun: 11:00 – 22:00<br/><small>Call to confirm availability</small></p></div><div class=\"footer-col footer-location\"><h4>Location</h4><p>Haveli restaurant 2<br/>Karnal, Haryana<br/><a href=\"https://maps.google.com\" target=\"_blank\" rel=\"noopener\">View on map</a></p></div><div class=\"footer-col footer-contact\"><h4>Contact</h4><p>Phone: [PHONE]<br/>Email: <a href=\"mailto:[EMAIL]\">[EMAIL]</a></p><div class=\"footer-social\"><a href=\"#facebook\" aria-label=\"Facebook\">f</a><a href=\"#instagram\" aria-label=\"Instagram\">📷</a><a href=\"#twitter\" aria-label=\"X\">𝕏</a></div></div></div><div class=\"footer-bottom\"><div class=\"footer-brand\">Haveli restaurant 2</div><div class=\"footer-copy\">© 2026 Haveli restaurant 2. All rights reserved.</div></div></footer>",
+  "shared_styles": "<style>:root{--font-serif:'Fraunces', 'Cormorant', 'Playfair Display', serif;--font-sans:'Inter', system-ui, sans-serif;--color-bg:#FAF7F2;--color-surface:#FFFFFF;--color-text-primary:#1F1611;--color-text-secondary:#6B5D52;--color-accent:#B8860B;--color-border:rgba(31,22,17,0.1);--color-header-bg:rgba(250,247,242,0.94);--color-footer-bg:#1F1611;--radius-sm:6px;--radius-md:12px;--radius-lg:32px;--shadow-sm:0 2px 8px rgba(31,22,17,0.06);--shadow-md:0 12px 36px rgba(31,22,17,0.1);--max-content-width:1200px;}*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}body{font-family:var(--font-sans);background:var(--color-bg);color:var(--color-text-primary);-webkit-font-smoothing:antialiased;line-height:1.5;font-size:16px}h1,h2,h3{font-family:var(--font-serif);color:var(--color-text-primary);line-height:1.15}a{color:inherit;text-decoration:none}img{max-width:100%;height:auto;display:block}main{max-width:var(--max-content-width);margin:0 auto;padding:24px}/* Header */.site-header{background:var(--color-header-bg);backdrop-filter:saturate(90%) blur(6px);box-shadow:var(--shadow-sm);border-bottom:1px solid var(--color-border)}.header-inner{max-width:var(--max-content-width);margin:0 auto;padding:18px 24px;display:flex;align-items:center;gap:16px}a.brand{font-family:var(--font-serif);font-weight:700;font-size:1.125rem;color:var(--color-text-primary)}.primary-nav{display:flex;gap:14px;margin-left:12px;flex:1;justify-content:center}.primary-nav a{padding:8px 10px;border-radius:8px;color:var(--color-text-primary);font-weight:600}.primary-nav a:hover{background:rgba(0,0,0,0.02)}.header-cta{margin-left:auto}.btn-reserve{display:inline-block;background:var(--color-accent);color:var(--color-surface);padding:10px 14px;border-radius:10px;font-weight:700;box-shadow:var(--shadow-sm)}.btn-reserve:hover{opacity:0.95}/* Footer */.site-footer{background:var(--color-footer-bg);color:var(--color-surface);padding:28px 16px} .footer-inner{max-width:var(--max-content-width);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.06)}.footer-col h4{font-family:var(--font-serif);margin-bottom:8px;font-size:1rem;color:var(--color-surface)}.footer-col p,a{color:rgba(255,255,255,0.9);font-size:0.95rem}.footer-social{margin-top:8px;display:flex;gap:12px}.footer-social a{color:rgba(255,255,255,0.95);font-weight:700}.footer-bottom{max-width:var(--max-content-width);margin:16px auto 0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;color:rgba(255,255,255,0.7)}.footer-copy{font-size:0.9rem}.footer-brand{font-weight:700}/* Utilities */.container{max-width:var(--max-content-width);margin:0 auto;padding:0 24px}.card{background:var(--color-surface);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);border:1px solid var(--color-border);padding:16px}.badge{display:inline-block;background:rgba(0,0,0,0.04);color:var(--color-text-secondary);padding:6px 8px;border-radius:8px;font-weight:600}/* Accessibility and responsiveness */@media (max-width:900px){.primary-nav{display:none}.header-inner{justify-content:space-between}.footer-inner{grid-template-columns:1fr}main{padding:16px}}</style>",
+  "image_strategy": {
+    "source": "unsplash",
+    "keywords": [
+      "haveli-dining",
+      "haryana-cuisine",
+      "tandoor-dishes",
+      "traditional-haveli-interior",
+      "thali"
+    ],
+    "fallback_color": "#FAF7F2"
+  },
+  "page_constraints": {
+    "max_sections_default": 3,
+    "max_words_default": 400,
+    "specific_overrides": {
+      "about": {
+        "max_sections": 3,
+        "max_words": 500,
+        "required_sections": [
+          "hero",
+          "bio"
+        ]
+      },
+      "contact": {
+        "max_sections": 2,
+        "max_words": 200,
+        "required_sections": [
+          "form",
+          "details"
+        ]
+      },
+      "menu": {
+        "max_sections": 3,
+        "max_words": 600,
+        "required_sections": [
+          "hero",
+          "categories"
+        ]
+      },
+      "reservation": {
+        "max_sections": 2,
+        "max_words": 300,
+        "required_sections": [
+          "form",
+          "details"
+        ]
+      }
+    }
+  },
+  "user_provided": {
+    "name": null,
+    "email": null,
+    "phone": null,
+    "location": "Karnal",
+    "social_handles": null
+  },
+  "social_urls": {
+    "facebook": null,
+    "instagram": null,
+    "twitter": null,
+    "linkedin": null,
+    "youtube": null,
+    "pinterest": null
+  }
+}
+PIPELINE: architect-agent,pm-agent,designer-agent,frontend-agent-static-landing,menu-agent,reservation-agent,about-agent,contact-agent,seo-agent,accessibility-agent,output-validator-agent,devops-agent
